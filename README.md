@@ -157,6 +157,15 @@ tools/                     demo-media, opname, logo/icoon
 android/                   Kotlin-app met dezelfde functie op de telefoon
 ```
 
+## Gerelateerde projecten
+
+Bekeken als inspiratie; er is geen code uit die projecten overgenomen.
+
+- [beetbox/beets](https://github.com/beetbox/beets) — muziekbibliotheek automatisch taggen vanuit MusicBrainz; dezelfde soort metadata-logica.
+- [alfg/ffmpeg-commander](https://github.com/alfg/ffmpeg-commander) — web-GUI die FFmpeg-opdrachten opbouwt.
+- [staxrip/staxrip](https://github.com/staxrip/staxrip), [CDgriffith/FastFlix](https://github.com/CDgriffith/FastFlix) en [jeanslack/Videomass](https://github.com/jeanslack/Videomass) — volledige FFmpeg-GUI's voor Windows en cross-platform.
+- [denizsafak/AutoSubSync](https://github.com/denizsafak/AutoSubSync), [smacke/ffsubsync](https://github.com/smacke/ffsubsync), [readbeyond/aeneas](https://github.com/readbeyond/aeneas) en [YaoFANGUK/video-subtitle-generator](https://github.com/YaoFANGUK/video-subtitle-generator) — ondertitels synchroniseren, uitlijnen of genereren naast het beeld.
+
 ## Licentie
 
 © 2026 Tom Werdens — alle rechten voorbehouden.
