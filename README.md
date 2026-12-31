@@ -157,9 +157,11 @@ tools/                     demo-media, opname, logo/icoon
 android/                   Kotlin-app met dezelfde functie op de telefoon
 ```
 
-## Gerelateerde projecten
+## Herkomst van onderdelen
 
-Bekeken als inspiratie; er is geen code uit die projecten overgenomen.
+Dit is eigen werk van Werdens Media; er is geen code, tekst of asset uit andere projecten overgenomen. Genoemd ter vergelijking (niet overgenomen): beetbox/beets, alfg/ffmpeg-commander, staxrip/staxrip, CDgriffith/FastFlix, jeanslack/Videomass, denizsafak/AutoSubSync, smacke/ffsubsync, readbeyond/aeneas, YaoFANGUK/video-subtitle-generator.
+
+Onderstaande projecten zijn alleen ter vergelijking bekeken en zijn geen overgenomen werk:
 
 - [beetbox/beets](https://github.com/beetbox/beets) — muziekbibliotheek automatisch taggen vanuit MusicBrainz; dezelfde soort metadata-logica.
 - [alfg/ffmpeg-commander](https://github.com/alfg/ffmpeg-commander) — web-GUI die FFmpeg-opdrachten opbouwt.
